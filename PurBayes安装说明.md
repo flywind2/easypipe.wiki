@@ -16,7 +16,7 @@ export PATH=$install_path/bin:$PATH
 # R CMD INSTALL --configure-args='--enable-rpath' rjags
 或者
 进入R环境，运行以下命令：
-> install.packages("rjags", configure.args="--enable-rpath")
+#> install.packages("rjags", configure.args="--enable-rpath")
 
 三、安装PurBayes
 进入R环境，运行以下命令：
